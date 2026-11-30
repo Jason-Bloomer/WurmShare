@@ -1,0 +1,2934 @@
+{
+ "form": "WurmShare_Overlay",
+ "controls": {
+  "LogScanTick": {
+   "name": "LogScanTick",
+   "type": "Timer",
+   "props": {
+    "Interval": 1000
+   },
+   "children": []
+  },
+  "MasterPanel": {
+   "name": "MasterPanel",
+   "type": "Panel",
+   "props": {
+    "BackColor": [
+     32,
+     48,
+     64
+    ],
+    "BorderStyle": "FixedSingle",
+    "Location": {
+     "x": 21,
+     "y": 21
+    },
+    "Margin": 0,
+    "Size": {
+     "w": 292,
+     "h": 448
+    },
+    "TabIndex": 22
+   },
+   "children": [
+    "BorderPanel1"
+   ]
+  },
+  "SettingsPanel": {
+   "name": "SettingsPanel",
+   "type": "Panel",
+   "props": {
+    "BackColor": [
+     32,
+     48,
+     64
+    ],
+    "Location": {
+     "x": 318,
+     "y": 21
+    },
+    "Size": {
+     "w": 313,
+     "h": 557
+    },
+    "TabIndex": 26,
+    "Visible": false
+   },
+   "children": [
+    "BorderPanel2"
+   ]
+  },
+  "DebugPanel": {
+   "name": "DebugPanel",
+   "type": "Panel",
+   "props": {
+    "BackColor": [
+     32,
+     48,
+     64
+    ],
+    "Location": {
+     "x": 637,
+     "y": 21
+    },
+    "Size": {
+     "w": 434,
+     "h": 573
+    },
+    "TabIndex": 27,
+    "Visible": false
+   },
+   "children": [
+    "BorderPanel3"
+   ]
+  },
+  "NetworkTimer": {
+   "name": "NetworkTimer",
+   "type": "Timer",
+   "props": {
+    "Interval": 3000
+   },
+   "children": []
+  },
+  "QuickStartGuidePanel": {
+   "name": "QuickStartGuidePanel",
+   "type": "Panel",
+   "props": {
+    "BackColor": [
+     32,
+     48,
+     64
+    ],
+    "Location": {
+     "x": 1077,
+     "y": 21
+    },
+    "Size": {
+     "w": 890,
+     "h": 475
+    },
+    "TabIndex": 28,
+    "Visible": false
+   },
+   "children": [
+    "BorderPanel4"
+   ]
+  },
+  "UpdateNotifPanel": {
+   "name": "UpdateNotifPanel",
+   "type": "Panel",
+   "props": {
+    "BackColor": [
+     32,
+     48,
+     64
+    ],
+    "Location": {
+     "x": 376,
+     "y": 627
+    },
+    "Size": {
+     "w": 434,
+     "h": 139
+    },
+    "TabIndex": 30,
+    "Visible": false
+   },
+   "children": [
+    "BorderPanel5"
+   ]
+  },
+  "BorderPanel5": {
+   "name": "BorderPanel5",
+   "type": "BorderPanel",
+   "props": {
+    "CornerBL": "border_corner_bottom_left2",
+    "CornerBR": "border_corner_bottom_right2",
+    "CornerTL": "border_corner_top_left2",
+    "CornerTR": "border_corner_top_right2",
+    "Dock": "Fill",
+    "EdgeBottom": "border_bottom_edge",
+    "EdgeLeft": "border_left",
+    "EdgeRight": "border_right",
+    "EdgeTop": "border_top",
+    "Location": {
+     "x": 0,
+     "y": 0
+    },
+    "Size": {
+     "w": 434,
+     "h": 139
+    },
+    "TabIndex": 25
+   },
+   "children": [
+    "UpdateNotifDismissButton",
+    "Button8",
+    "UpdateNotifSubPanel"
+   ]
+  },
+  "UpdateNotifDismissButton": {
+   "name": "UpdateNotifDismissButton",
+   "type": "Button",
+   "props": {
+    "Anchor": [
+     "Top",
+     "Right"
+    ],
+    "BackColor": [
+     255,
+     0,
+     0
+    ],
+    "BackgroundImage": "Close_Button",
+    "BackgroundImageLayout": "Center",
+    "Cursor": "No",
+    "FlatStyle": "Popup",
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 5.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     0,
+     0
+    ],
+    "Location": {
+     "x": 410,
+     "y": 0
+    },
+    "Margin": 2,
+    "Size": {
+     "w": 24,
+     "h": 24
+    },
+    "TabIndex": 21,
+    "TextAlign": "BottomLeft",
+    "UseVisualStyleBackColor": false
+   },
+   "children": []
+  },
+  "Button8": {
+   "name": "Button8",
+   "type": "Button",
+   "props": {
+    "BackColor": [
+     222,
+     184,
+     135
+    ],
+    "BackgroundImage": "drag_nub",
+    "BackgroundImageLayout": "Center",
+    "Cursor": "SizeAll",
+    "FlatStyle": "Popup",
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 5.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     255,
+     0
+    ],
+    "Location": {
+     "x": 0,
+     "y": 0
+    },
+    "Margin": 2,
+    "Size": {
+     "w": 24,
+     "h": 24
+    },
+    "TabIndex": 20,
+    "TextAlign": "BottomLeft",
+    "UseVisualStyleBackColor": false
+   },
+   "children": []
+  },
+  "UpdateNotifSubPanel": {
+   "name": "UpdateNotifSubPanel",
+   "type": "Panel",
+   "props": {
+    "BackColor": [
+     16,
+     32,
+     48
+    ],
+    "Location": {
+     "x": 19,
+     "y": 20
+    },
+    "Size": {
+     "w": 396,
+     "h": 99
+    },
+    "TabIndex": 29
+   },
+   "children": [
+    "UpdateButton2",
+    "UpdateButton1",
+    "UpdateNotifText"
+   ]
+  },
+  "UpdateButton2": {
+   "name": "UpdateButton2",
+   "type": "Button",
+   "props": {
+    "BackColor": [
+     32,
+     48,
+     64
+    ],
+    "FlatStyle": "Flat",
+    "ForeColor": [
+     215,
+     180,
+     140
+    ],
+    "Location": {
+     "x": 243,
+     "y": 55
+    },
+    "Size": {
+     "w": 119,
+     "h": 23
+    },
+    "TabIndex": 51,
+    "Text": "Manual Download",
+    "UseVisualStyleBackColor": false
+   },
+   "children": []
+  },
+  "UpdateButton1": {
+   "name": "UpdateButton1",
+   "type": "Button",
+   "props": {
+    "BackColor": [
+     32,
+     48,
+     64
+    ],
+    "FlatStyle": "Flat",
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 34,
+     "y": 55
+    },
+    "Size": {
+     "w": 119,
+     "h": 23
+    },
+    "TabIndex": 50,
+    "Text": "Automatic Update",
+    "UseVisualStyleBackColor": false
+   },
+   "children": []
+  },
+  "UpdateNotifText": {
+   "name": "UpdateNotifText",
+   "type": "Label",
+   "props": {
+    "Dock": "Top",
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 0,
+     "y": 0
+    },
+    "Size": {
+     "w": 396,
+     "h": 35
+    },
+    "TabIndex": 49,
+    "Text": "Checking for updates...",
+    "TextAlign": "MiddleCenter"
+   },
+   "children": []
+  },
+  "BorderPanel4": {
+   "name": "BorderPanel4",
+   "type": "BorderPanel",
+   "props": {
+    "CornerBL": "border_corner_bottom_left2",
+    "CornerBR": "border_corner_bottom_right2",
+    "CornerTL": "border_corner_top_left2",
+    "CornerTR": "border_corner_top_right2",
+    "Dock": "Fill",
+    "EdgeBottom": "border_bottom_edge",
+    "EdgeLeft": "border_left",
+    "EdgeRight": "border_right",
+    "EdgeTop": "border_top",
+    "Location": {
+     "x": 0,
+     "y": 0
+    },
+    "Size": {
+     "w": 890,
+     "h": 475
+    },
+    "TabIndex": 25
+   },
+   "children": [
+    "Label44",
+    "Label43",
+    "Label42",
+    "Label41",
+    "Label40",
+    "Label39",
+    "Button5",
+    "Label37",
+    "Label36",
+    "Label35",
+    "Label34",
+    "Label32",
+    "GroupBox4",
+    "Label17",
+    "Label13",
+    "Label12",
+    "Label11",
+    "Label9"
+   ]
+  },
+  "Label44": {
+   "name": "Label44",
+   "type": "Label",
+   "props": {
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 8.0,
+     "bold": false
+    },
+    "ForeColor": [
+     185,
+     135,
+     105
+    ],
+    "Location": {
+     "x": 17,
+     "y": 383
+    },
+    "Size": {
+     "w": 857,
+     "h": 73
+    },
+    "TabIndex": 48,
+    "Text": "WurmMaps.XYZ is NOT affiliated with Wurm Online, GameThrill AB, Wurm Unlimited, or any other related parent or subsidiary companies, products or intellectual property in any way. WurmMaps.XYZ is an unofficial fan site for the Wurm Online MMORPG, and Wurm Unlimited. WurmMaps.XYZ does not claim ownership of any material assets displayed in this application. WurmShare uses image assets which are taken directly from the game, in accordance with United States Fair Use Copyright Law §107. All image assets used in this application are copyrighted to their respective owners; No copyright infringement is ever intended. WurmMaps.XYZ is a non-profit website run by players, and exists for entertainment and educational purposes only. ",
+    "TextAlign": "MiddleCenter"
+   },
+   "children": []
+  },
+  "Label43": {
+   "name": "Label43",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 27,
+     "y": 349
+    },
+    "Size": {
+     "w": 412,
+     "h": 17
+    },
+    "TabIndex": 47,
+    "Text": "For all other users, simply click \"Join\" to join an existing channel."
+   },
+   "children": []
+  },
+  "Label42": {
+   "name": "Label42",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 100,
+     "y": 306
+    },
+    "Size": {
+     "w": 219,
+     "h": 17
+    },
+    "TabIndex": 46,
+    "Text": "This only needs to be done once."
+   },
+   "children": []
+  },
+  "Label41": {
+   "name": "Label41",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 58,
+     "y": 289
+    },
+    "Size": {
+     "w": 344,
+     "h": 17
+    },
+    "TabIndex": 45,
+    "Text": "have not used before, you first need to click \"Create\"."
+   },
+   "children": []
+  },
+  "Label40": {
+   "name": "Label40",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 41,
+     "y": 272
+    },
+    "Size": {
+     "w": 379,
+     "h": 17
+    },
+    "TabIndex": 44,
+    "Text": "If you are creating a new channel, or using a password you"
+   },
+   "children": []
+  },
+  "Label39": {
+   "name": "Label39",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     255,
+     0
+    ],
+    "Location": {
+     "x": 164,
+     "y": 255
+    },
+    "Size": {
+     "w": 93,
+     "h": 17
+    },
+    "TabIndex": 43,
+    "Text": "You're all set!"
+   },
+   "children": []
+  },
+  "Button5": {
+   "name": "Button5",
+   "type": "Button",
+   "props": {
+    "BackColor": [
+     222,
+     184,
+     135
+    ],
+    "BackgroundImage": "drag_nub",
+    "BackgroundImageLayout": "Center",
+    "Cursor": "SizeAll",
+    "FlatStyle": "Popup",
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 5.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     255,
+     0
+    ],
+    "Location": {
+     "x": 0,
+     "y": 0
+    },
+    "Margin": 2,
+    "Size": {
+     "w": 24,
+     "h": 24
+    },
+    "TabIndex": 21,
+    "TextAlign": "BottomLeft",
+    "UseVisualStyleBackColor": false
+   },
+   "children": []
+  },
+  "Label37": {
+   "name": "Label37",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 41,
+     "y": 218
+    },
+    "Size": {
+     "w": 380,
+     "h": 17
+    },
+    "TabIndex": 42,
+    "Text": "and Water bars as neatly as possible, resize as necessary."
+   },
+   "children": []
+  },
+  "Label36": {
+   "name": "Label36",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 41,
+     "y": 201
+    },
+    "Size": {
+     "w": 374,
+     "h": 17
+    },
+    "TabIndex": 41,
+    "Text": "Click and Drag these boxes to fit over your Stamina, Food,"
+   },
+   "children": []
+  },
+  "Label35": {
+   "name": "Label35",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 41,
+     "y": 172
+    },
+    "Size": {
+     "w": 336,
+     "h": 17
+    },
+    "TabIndex": 40,
+    "Text": "colored boxes in the upper-left corner of the screen."
+   },
+   "children": []
+  },
+  "Label34": {
+   "name": "Label34",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 41,
+     "y": 155
+    },
+    "Size": {
+     "w": 361,
+     "h": 17
+    },
+    "TabIndex": 39,
+    "Text": "With the Settings Panel open, there will be a set of small"
+   },
+   "children": []
+  },
+  "Label32": {
+   "name": "Label32",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 41,
+     "y": 98
+    },
+    "Size": {
+     "w": 329,
+     "h": 17
+    },
+    "TabIndex": 38,
+    "Text": "Check each option and verify that it is set correctly."
+   },
+   "children": []
+  },
+  "GroupBox4": {
+   "name": "GroupBox4",
+   "type": "GroupBox",
+   "props": {
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 12.0,
+     "bold": true
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 443,
+     "y": 18
+    },
+    "Size": {
+     "w": 422,
+     "h": 360
+    },
+    "TabIndex": 37,
+    "TabStop": false,
+    "Text": "User Settings"
+   },
+   "children": [
+    "Label10",
+    "Label31",
+    "Label14",
+    "Label29",
+    "Label15",
+    "Label30",
+    "Label16",
+    "Label28",
+    "Label20",
+    "Label27",
+    "Label19",
+    "Label23",
+    "Label18",
+    "Label24",
+    "Label22",
+    "Label26",
+    "Label21"
+   ]
+  },
+  "Label10": {
+   "name": "Label10",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 12.0,
+     "bold": true
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 17,
+     "y": 31
+    },
+    "Size": {
+     "w": 72,
+     "h": 20
+    },
+    "TabIndex": 16,
+    "Text": "Server -"
+   },
+   "children": []
+  },
+  "Label31": {
+   "name": "Label31",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 18,
+     "y": 316
+    },
+    "Size": {
+     "w": 318,
+     "h": 17
+    },
+    "TabIndex": 36,
+    "Text": "This also determines your name within the group."
+   },
+   "children": []
+  },
+  "Label14": {
+   "name": "Label14",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 95,
+     "y": 34
+    },
+    "Size": {
+     "w": 285,
+     "h": 17
+    },
+    "TabIndex": 20,
+    "Text": "The communication server used by the app."
+   },
+   "children": []
+  },
+  "Label29": {
+   "name": "Label29",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 120,
+     "y": 299
+    },
+    "Size": {
+     "w": 290,
+     "h": 17
+    },
+    "TabIndex": 35,
+    "Text": "The name of the account to share data from."
+   },
+   "children": []
+  },
+  "Label15": {
+   "name": "Label15",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 18,
+     "y": 55
+    },
+    "Size": {
+     "w": 361,
+     "h": 17
+    },
+    "TabIndex": 21,
+    "Text": "This does not need to be changed unless your group is "
+   },
+   "children": []
+  },
+  "Label30": {
+   "name": "Label30",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 12.0,
+     "bold": true
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 17,
+     "y": 296
+    },
+    "Size": {
+     "w": 99,
+     "h": 20
+    },
+    "TabIndex": 34,
+    "Text": "Character -"
+   },
+   "children": []
+  },
+  "Label16": {
+   "name": "Label16",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 18,
+     "y": 72
+    },
+    "Size": {
+     "w": 247,
+     "h": 17
+    },
+    "TabIndex": 22,
+    "Text": "using a private communication server."
+   },
+   "children": []
+  },
+  "Label28": {
+   "name": "Label28",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 18,
+     "y": 240
+    },
+    "Size": {
+     "w": 380,
+     "h": 17
+    },
+    "TabIndex": 33,
+    "Text": "For Steam, this is usually inside a folder called \"gamedata\"."
+   },
+   "children": []
+  },
+  "Label20": {
+   "name": "Label20",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 12.0,
+     "bold": true
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 17,
+     "y": 108
+    },
+    "Size": {
+     "w": 97,
+     "h": 20
+    },
+    "TabIndex": 23,
+    "Text": "Password -"
+   },
+   "children": []
+  },
+  "Label27": {
+   "name": "Label27",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 18,
+     "y": 223
+    },
+    "Size": {
+     "w": 335,
+     "h": 17
+    },
+    "TabIndex": 32,
+    "Text": "There will be a file called \"wurm.install\" in this folder."
+   },
+   "children": []
+  },
+  "Label19": {
+   "name": "Label19",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 111,
+     "y": 111
+    },
+    "Size": {
+     "w": 228,
+     "h": 17
+    },
+    "TabIndex": 24,
+    "Text": "Enter the password for your group."
+   },
+   "children": []
+  },
+  "Label23": {
+   "name": "Label23",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 18,
+     "y": 257
+    },
+    "Size": {
+     "w": 330,
+     "h": 17
+    },
+    "TabIndex": 31,
+    "Text": "Without this, log-based events will not be triggered."
+   },
+   "children": []
+  },
+  "Label18": {
+   "name": "Label18",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 18,
+     "y": 132
+    },
+    "Size": {
+     "w": 392,
+     "h": 17
+    },
+    "TabIndex": 25,
+    "Text": "This MUST be the same for all users who want to share data."
+   },
+   "children": []
+  },
+  "Label24": {
+   "name": "Label24",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 126,
+     "y": 206
+    },
+    "Size": {
+     "w": 276,
+     "h": 17
+    },
+    "TabIndex": 30,
+    "Text": "Enter the path to your Wurm Online install."
+   },
+   "children": []
+  },
+  "Label22": {
+   "name": "Label22",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 12.0,
+     "bold": true
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 17,
+     "y": 166
+    },
+    "Size": {
+     "w": 134,
+     "h": 20
+    },
+    "TabIndex": 26,
+    "Text": "Game Version -"
+   },
+   "children": []
+  },
+  "Label26": {
+   "name": "Label26",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 12.0,
+     "bold": true
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 17,
+     "y": 203
+    },
+    "Size": {
+     "w": 110,
+     "h": 20
+    },
+    "TabIndex": 29,
+    "Text": "Game Path -"
+   },
+   "children": []
+  },
+  "Label21": {
+   "name": "Label21",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 152,
+     "y": 169
+    },
+    "Size": {
+     "w": 172,
+     "h": 17
+    },
+    "TabIndex": 27,
+    "Text": "Select your game version."
+   },
+   "children": []
+  },
+  "Label17": {
+   "name": "Label17",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 21,
+     "y": 301
+    },
+    "Size": {
+     "w": 0,
+     "h": 17
+    },
+    "TabIndex": 28
+   },
+   "children": []
+  },
+  "Label13": {
+   "name": "Label13",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     255,
+     0
+    ],
+    "Location": {
+     "x": 41,
+     "y": 115
+    },
+    "Size": {
+     "w": 381,
+     "h": 17
+    },
+    "TabIndex": 19,
+    "Text": "Refer to the box on the left for explanations of each setting."
+   },
+   "children": []
+  },
+  "Label12": {
+   "name": "Label12",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 41,
+     "y": 81
+    },
+    "Size": {
+     "w": 346,
+     "h": 17
+    },
+    "TabIndex": 18,
+    "Text": "Gear Icon in the upper-left corner of the main window."
+   },
+   "children": []
+  },
+  "Label11": {
+   "name": "Label11",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 41,
+     "y": 64
+    },
+    "Size": {
+     "w": 346,
+     "h": 17
+    },
+    "TabIndex": 17,
+    "Text": "To get started, open the settings panel by clicking the"
+   },
+   "children": []
+  },
+  "Label9": {
+   "name": "Label9",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 12.0,
+     "bold": true
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 90,
+     "y": 34
+    },
+    "Size": {
+     "w": 262,
+     "h": 20
+    },
+    "TabIndex": 1,
+    "Text": "WurmShare - Quick Start Guide"
+   },
+   "children": []
+  },
+  "BorderPanel3": {
+   "name": "BorderPanel3",
+   "type": "BorderPanel",
+   "props": {
+    "CornerBL": "border_corner_bottom_left2",
+    "CornerBR": "border_corner_bottom_right2",
+    "CornerTL": "border_corner_top_left2",
+    "CornerTR": "border_corner_top_right2",
+    "Dock": "Fill",
+    "EdgeBottom": "border_bottom_edge",
+    "EdgeLeft": "border_left",
+    "EdgeRight": "border_right",
+    "EdgeTop": "border_top",
+    "Location": {
+     "x": 0,
+     "y": 0
+    },
+    "Size": {
+     "w": 434,
+     "h": 573
+    },
+    "TabIndex": 25
+   },
+   "children": [
+    "Button4",
+    "Label33",
+    "CombatTextBox",
+    "EventTextBox",
+    "NetCommsTextBox",
+    "Label6"
+   ]
+  },
+  "Button4": {
+   "name": "Button4",
+   "type": "Button",
+   "props": {
+    "BackColor": [
+     222,
+     184,
+     135
+    ],
+    "BackgroundImage": "drag_nub",
+    "BackgroundImageLayout": "Center",
+    "Cursor": "SizeAll",
+    "FlatStyle": "Popup",
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 5.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     255,
+     0
+    ],
+    "Location": {
+     "x": 0,
+     "y": 0
+    },
+    "Margin": 2,
+    "Size": {
+     "w": 24,
+     "h": 24
+    },
+    "TabIndex": 20,
+    "TextAlign": "BottomLeft",
+    "UseVisualStyleBackColor": false
+   },
+   "children": []
+  },
+  "Label33": {
+   "name": "Label33",
+   "type": "Label",
+   "props": {
+    "Anchor": [
+     "Bottom"
+    ],
+    "AutoSize": true,
+    "ForeColor": [
+     222,
+     184,
+     135
+    ],
+    "Location": {
+     "x": 197,
+     "y": 24
+    },
+    "Size": {
+     "w": 215,
+     "h": 13
+    },
+    "TabIndex": 18,
+    "Text": "This is useful for developers and debugging."
+   },
+   "children": []
+  },
+  "CombatTextBox": {
+   "name": "CombatTextBox",
+   "type": "RichTextBox",
+   "props": {
+    "BackColor": [
+     16,
+     32,
+     48
+    ],
+    "BorderStyle": "None",
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 24,
+     "y": 386
+    },
+    "Size": {
+     "w": 388,
+     "h": 164
+    },
+    "TabIndex": 14,
+    "Text": ""
+   },
+   "children": []
+  },
+  "EventTextBox": {
+   "name": "EventTextBox",
+   "type": "RichTextBox",
+   "props": {
+    "BackColor": [
+     16,
+     32,
+     48
+    ],
+    "BorderStyle": "None",
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 24,
+     "y": 216
+    },
+    "Size": {
+     "w": 388,
+     "h": 164
+    },
+    "TabIndex": 13,
+    "Text": ""
+   },
+   "children": []
+  },
+  "NetCommsTextBox": {
+   "name": "NetCommsTextBox",
+   "type": "RichTextBox",
+   "props": {
+    "BackColor": [
+     16,
+     32,
+     48
+    ],
+    "BorderStyle": "None",
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 24,
+     "y": 44
+    },
+    "Size": {
+     "w": 388,
+     "h": 164
+    },
+    "TabIndex": 2,
+    "Text": ""
+   },
+   "children": []
+  },
+  "Label6": {
+   "name": "Label6",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 12.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 20,
+     "y": 21
+    },
+    "Size": {
+     "w": 124,
+     "h": 20
+    },
+    "TabIndex": 1,
+    "Text": "DEBUG PANEL"
+   },
+   "children": []
+  },
+  "BorderPanel2": {
+   "name": "BorderPanel2",
+   "type": "BorderPanel",
+   "props": {
+    "CornerBL": "border_corner_bottom_left2",
+    "CornerBR": "border_corner_bottom_right2",
+    "CornerTL": "border_corner_top_left2",
+    "CornerTR": "border_corner_top_right2",
+    "Dock": "Fill",
+    "EdgeBottom": "border_bottom_edge",
+    "EdgeLeft": "border_left",
+    "EdgeRight": "border_right",
+    "EdgeTop": "border_top",
+    "Location": {
+     "x": 0,
+     "y": 0
+    },
+    "Size": {
+     "w": 313,
+     "h": 557
+    },
+    "TabIndex": 25
+   },
+   "children": [
+    "GroupBox5",
+    "Button3",
+    "GroupBox3",
+    "GroupBox1",
+    "Button2",
+    "GroupBox2",
+    "Label3",
+    "Label1"
+   ]
+  },
+  "Button3": {
+   "name": "Button3",
+   "type": "Button",
+   "props": {
+    "BackColor": [
+     222,
+     184,
+     135
+    ],
+    "BackgroundImage": "drag_nub",
+    "BackgroundImageLayout": "Center",
+    "Cursor": "SizeAll",
+    "FlatStyle": "Popup",
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 5.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     255,
+     0
+    ],
+    "Location": {
+     "x": 0,
+     "y": 0
+    },
+    "Margin": 2,
+    "Size": {
+     "w": 24,
+     "h": 24
+    },
+    "TabIndex": 19,
+    "TextAlign": "BottomLeft",
+    "UseVisualStyleBackColor": false
+   },
+   "children": []
+  },
+  "GroupBox3": {
+   "name": "GroupBox3",
+   "type": "GroupBox",
+   "props": {
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 24,
+     "y": 335
+    },
+    "Size": {
+     "w": 269,
+     "h": 54
+    },
+    "TabIndex": 17,
+    "TabStop": false,
+    "Text": "Party Display Settings"
+   },
+   "children": [
+    "CheckBox2",
+    "NumericUpDown1",
+    "Label2"
+   ]
+  },
+  "CheckBox2": {
+   "name": "CheckBox2",
+   "type": "CheckBox",
+   "props": {
+    "AutoSize": true,
+    "Checked": true,
+    "CheckState": "Checked",
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 137,
+     "y": 20
+    },
+    "Size": {
+     "w": 120,
+     "h": 17
+    },
+    "TabIndex": 6,
+    "Text": "Display Self In Party",
+    "UseVisualStyleBackColor": true
+   },
+   "children": []
+  },
+  "NumericUpDown1": {
+   "name": "NumericUpDown1",
+   "type": "NumericUpDown",
+   "props": {
+    "BackColor": [
+     16,
+     32,
+     48
+    ],
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 59,
+     "y": 19
+    },
+    "Maximum": 10,
+    "Minimum": 1,
+    "Size": {
+     "w": 33,
+     "h": 20
+    },
+    "TabIndex": 5,
+    "Value": 1
+   },
+   "children": []
+  },
+  "Label2": {
+   "name": "Label2",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 9,
+     "y": 21
+    },
+    "Size": {
+     "w": 50,
+     "h": 13
+    },
+    "TabIndex": 4,
+    "Text": "Columns:"
+   },
+   "children": []
+  },
+  "GroupBox1": {
+   "name": "GroupBox1",
+   "type": "GroupBox",
+   "props": {
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 24,
+     "y": 176
+    },
+    "Size": {
+     "w": 269,
+     "h": 149
+    },
+    "TabIndex": 15,
+    "TabStop": false,
+    "Text": "Character Settings"
+   },
+   "children": [
+    "RadioButton2",
+    "RadioButton1",
+    "Label25",
+    "Label8",
+    "GamePathTextBox",
+    "Label7",
+    "CharacterNameTextBox",
+    "CheckBox1"
+   ]
+  },
+  "RadioButton2": {
+   "name": "RadioButton2",
+   "type": "RadioButton",
+   "props": {
+    "AutoSize": true,
+    "Location": {
+     "x": 121,
+     "y": 45
+    },
+    "Size": {
+     "w": 55,
+     "h": 17
+    },
+    "TabIndex": 18,
+    "Text": "Steam",
+    "UseVisualStyleBackColor": true
+   },
+   "children": []
+  },
+  "RadioButton1": {
+   "name": "RadioButton1",
+   "type": "RadioButton",
+   "props": {
+    "AutoSize": true,
+    "Checked": true,
+    "Location": {
+     "x": 121,
+     "y": 25
+    },
+    "Size": {
+     "w": 79,
+     "h": 17
+    },
+    "TabIndex": 17,
+    "TabStop": true,
+    "Text": "Standalone",
+    "UseVisualStyleBackColor": true
+   },
+   "children": []
+  },
+  "Label25": {
+   "name": "Label25",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 3,
+     "y": 36
+    },
+    "Size": {
+     "w": 76,
+     "h": 13
+    },
+    "TabIndex": 16,
+    "Text": "Game Version:"
+   },
+   "children": []
+  },
+  "Label8": {
+   "name": "Label8",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 3,
+     "y": 70
+    },
+    "Size": {
+     "w": 63,
+     "h": 13
+    },
+    "TabIndex": 15,
+    "Text": "Game Path:"
+   },
+   "children": []
+  },
+  "GamePathTextBox": {
+   "name": "GamePathTextBox",
+   "type": "TextBox",
+   "props": {
+    "BackColor": [
+     16,
+     32,
+     48
+    ],
+    "BorderStyle": "FixedSingle",
+    "ForeColor": [
+     255,
+     255,
+     0
+    ],
+    "Location": {
+     "x": 72,
+     "y": 68
+    },
+    "Size": {
+     "w": 191,
+     "h": 20
+    },
+    "TabIndex": 14,
+    "Text": "C:\\Program Files\\Wurm Online\\"
+   },
+   "children": []
+  },
+  "Label7": {
+   "name": "Label7",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 3,
+     "y": 96
+    },
+    "Size": {
+     "w": 56,
+     "h": 13
+    },
+    "TabIndex": 13,
+    "Text": "Character:"
+   },
+   "children": []
+  },
+  "CharacterNameTextBox": {
+   "name": "CharacterNameTextBox",
+   "type": "TextBox",
+   "props": {
+    "BackColor": [
+     16,
+     32,
+     48
+    ],
+    "BorderStyle": "FixedSingle",
+    "ForeColor": [
+     255,
+     255,
+     0
+    ],
+    "Location": {
+     "x": 72,
+     "y": 94
+    },
+    "Size": {
+     "w": 191,
+     "h": 20
+    },
+    "TabIndex": 11
+   },
+   "children": []
+  },
+  "CheckBox1": {
+   "name": "CheckBox1",
+   "type": "CheckBox",
+   "props": {
+    "AutoSize": true,
+    "Checked": true,
+    "CheckState": "Checked",
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 66,
+     "y": 121
+    },
+    "Size": {
+     "w": 134,
+     "h": 17
+    },
+    "TabIndex": 0,
+    "Text": "Enable Favor Tracking",
+    "UseVisualStyleBackColor": true
+   },
+   "children": []
+  },
+  "Button2": {
+   "name": "Button2",
+   "type": "Button",
+   "props": {
+    "BackColor": [
+     255,
+     255,
+     255,
+     0
+    ],
+    "BackgroundImage": "bolt",
+    "BackgroundImageLayout": "Stretch",
+    "FlatStyle": "Popup",
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 5.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     255,
+     0
+    ],
+    "Location": {
+     "x": 290,
+     "y": 2
+    },
+    "Margin": 2,
+    "Size": {
+     "w": 21,
+     "h": 22
+    },
+    "TabIndex": 14,
+    "TextAlign": "BottomLeft",
+    "UseVisualStyleBackColor": false
+   },
+   "children": []
+  },
+  "GroupBox2": {
+   "name": "GroupBox2",
+   "type": "GroupBox",
+   "props": {
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 24,
+     "y": 53
+    },
+    "Size": {
+     "w": 269,
+     "h": 117
+    },
+    "TabIndex": 16,
+    "TabStop": false,
+    "Text": "Network Communication"
+   },
+   "children": [
+    "Label5",
+    "Label4",
+    "ServerAddressBox",
+    "btnJoin",
+    "txtPassword",
+    "btnHost",
+    "btnLeave"
+   ]
+  },
+  "Label5": {
+   "name": "Label5",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 3,
+     "y": 57
+    },
+    "Size": {
+     "w": 56,
+     "h": 13
+    },
+    "TabIndex": 12,
+    "Text": "Password:"
+   },
+   "children": []
+  },
+  "Label4": {
+   "name": "Label4",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 3,
+     "y": 31
+    },
+    "Size": {
+     "w": 41,
+     "h": 13
+    },
+    "TabIndex": 6,
+    "Text": "Server:"
+   },
+   "children": []
+  },
+  "ServerAddressBox": {
+   "name": "ServerAddressBox",
+   "type": "TextBox",
+   "props": {
+    "BackColor": [
+     16,
+     32,
+     48
+    ],
+    "BorderStyle": "FixedSingle",
+    "ForeColor": [
+     255,
+     255,
+     0
+    ],
+    "Location": {
+     "x": 65,
+     "y": 29
+    },
+    "Size": {
+     "w": 198,
+     "h": 20
+    },
+    "TabIndex": 11,
+    "Text": "https://wurmmaps.xyz/WurmShare"
+   },
+   "children": []
+  },
+  "btnJoin": {
+   "name": "btnJoin",
+   "type": "Button",
+   "props": {
+    "FlatStyle": "Flat",
+    "Location": {
+     "x": 136,
+     "y": 81
+    },
+    "Size": {
+     "w": 75,
+     "h": 23
+    },
+    "TabIndex": 9,
+    "Text": "Join",
+    "UseVisualStyleBackColor": true
+   },
+   "children": []
+  },
+  "txtPassword": {
+   "name": "txtPassword",
+   "type": "TextBox",
+   "props": {
+    "BackColor": [
+     16,
+     32,
+     48
+    ],
+    "BorderStyle": "FixedSingle",
+    "ForeColor": [
+     255,
+     255,
+     0
+    ],
+    "Location": {
+     "x": 65,
+     "y": 55
+    },
+    "Size": {
+     "w": 198,
+     "h": 20
+    },
+    "TabIndex": 7
+   },
+   "children": []
+  },
+  "btnHost": {
+   "name": "btnHost",
+   "type": "Button",
+   "props": {
+    "FlatStyle": "Flat",
+    "Location": {
+     "x": 55,
+     "y": 81
+    },
+    "Size": {
+     "w": 75,
+     "h": 23
+    },
+    "TabIndex": 8,
+    "Text": "Create",
+    "UseVisualStyleBackColor": true
+   },
+   "children": []
+  },
+  "btnLeave": {
+   "name": "btnLeave",
+   "type": "Button",
+   "props": {
+    "FlatStyle": "Flat",
+    "Location": {
+     "x": 55,
+     "y": 81
+    },
+    "Size": {
+     "w": 156,
+     "h": 23
+    },
+    "TabIndex": 10,
+    "Text": "Leave",
+    "UseVisualStyleBackColor": true,
+    "Visible": false
+   },
+   "children": []
+  },
+  "Label3": {
+   "name": "Label3",
+   "type": "Label",
+   "props": {
+    "Anchor": [
+     "Bottom"
+    ],
+    "AutoSize": true,
+    "ForeColor": [
+     222,
+     184,
+     135
+    ],
+    "Location": {
+     "x": 40,
+     "y": 520
+    },
+    "Size": {
+     "w": 239,
+     "h": 13
+    },
+    "TabIndex": 6,
+    "Text": "Click the Settings button again to hide this dialog."
+   },
+   "children": []
+  },
+  "Label1": {
+   "name": "Label1",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 12.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 75,
+     "y": 21
+    },
+    "Size": {
+     "w": 166,
+     "h": 20
+    },
+    "TabIndex": 1,
+    "Text": "WurmShare - Settings"
+   },
+   "children": []
+  },
+  "BorderPanel1": {
+   "name": "BorderPanel1",
+   "type": "BorderPanel",
+   "props": {
+    "CornerBL": "border_corner_bottom_left2",
+    "CornerBR": "border_corner_bottom_right2",
+    "CornerTL": "border_corner_top_left2",
+    "CornerTR": "border_corner_top_right2",
+    "Dock": "Fill",
+    "EdgeBottom": "border_bottom_edge",
+    "EdgeLeft": "border_left",
+    "EdgeRight": "border_right",
+    "EdgeTop": "border_top",
+    "Location": {
+     "x": 0,
+     "y": 0
+    },
+    "Size": {
+     "w": 290,
+     "h": 446
+    },
+    "TabIndex": 0
+   },
+   "children": [
+    "pnlPartyHost",
+    "Panel2"
+   ]
+  },
+  "pnlPartyHost": {
+   "name": "pnlPartyHost",
+   "type": "Panel",
+   "props": {
+    "BackColor": [
+     255,
+     255,
+     255,
+     0
+    ],
+    "Dock": "Fill",
+    "Location": {
+     "x": 0,
+     "y": 24
+    },
+    "Size": {
+     "w": 290,
+     "h": 422
+    },
+    "TabIndex": 21
+   },
+   "children": [
+    "MasterPanelResizeGrabber"
+   ]
+  },
+  "MasterPanelResizeGrabber": {
+   "name": "MasterPanelResizeGrabber",
+   "type": "Button",
+   "props": {
+    "Anchor": [
+     "Bottom",
+     "Right"
+    ],
+    "BackColor": [
+     32,
+     48,
+     64
+    ],
+    "BackgroundImage": "resize_nub",
+    "BackgroundImageLayout": "Zoom",
+    "Cursor": "SizeNWSE",
+    "FlatStyle": "Flat",
+    "ForeColor": [
+     32,
+     48,
+     64
+    ],
+    "Location": {
+     "x": 265,
+     "y": 398
+    },
+    "Size": {
+     "w": 14,
+     "h": 14
+    },
+    "TabIndex": 23,
+    "UseVisualStyleBackColor": false
+   },
+   "children": []
+  },
+  "Panel2": {
+   "name": "Panel2",
+   "type": "Panel",
+   "props": {
+    "BackColor": [
+     255,
+     255,
+     255,
+     0
+    ],
+    "Dock": "Top",
+    "Location": {
+     "x": 0,
+     "y": 0
+    },
+    "Size": {
+     "w": 290,
+     "h": 24
+    },
+    "TabIndex": 23
+   },
+   "children": [
+    "Button7",
+    "Button6",
+    "MainButton",
+    "MasterPanelTitle",
+    "Button1"
+   ]
+  },
+  "Button7": {
+   "name": "Button7",
+   "type": "Button",
+   "props": {
+    "Anchor": [
+     "Top",
+     "Right"
+    ],
+    "BackColor": [
+     255,
+     0,
+     0
+    ],
+    "BackgroundImage": "Close_Button",
+    "BackgroundImageLayout": "Center",
+    "Cursor": "No",
+    "FlatStyle": "Popup",
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 5.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     0,
+     0
+    ],
+    "Location": {
+     "x": 266,
+     "y": 0
+    },
+    "Margin": 2,
+    "Size": {
+     "w": 24,
+     "h": 24
+    },
+    "TabIndex": 20,
+    "TextAlign": "BottomLeft",
+    "UseVisualStyleBackColor": false
+   },
+   "children": []
+  },
+  "Button6": {
+   "name": "Button6",
+   "type": "Button",
+   "props": {
+    "BackColor": [
+     255,
+     255,
+     255,
+     0
+    ],
+    "BackgroundImage": "serverinfo_ui",
+    "BackgroundImageLayout": "Stretch",
+    "FlatStyle": "Popup",
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 5.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     255,
+     0
+    ],
+    "Location": {
+     "x": 52,
+     "y": 2
+    },
+    "Margin": 2,
+    "Size": {
+     "w": 21,
+     "h": 22
+    },
+    "TabIndex": 19,
+    "TextAlign": "BottomLeft",
+    "UseVisualStyleBackColor": false
+   },
+   "children": []
+  },
+  "MainButton": {
+   "name": "MainButton",
+   "type": "Button",
+   "props": {
+    "BackColor": [
+     222,
+     184,
+     135
+    ],
+    "BackgroundImage": "drag_nub",
+    "Cursor": "SizeAll",
+    "FlatStyle": "Popup",
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 5.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     255,
+     0
+    ],
+    "Location": {
+     "x": 0,
+     "y": 0
+    },
+    "Margin": 2,
+    "Size": {
+     "w": 24,
+     "h": 24
+    },
+    "TabIndex": 12,
+    "TextAlign": "BottomLeft",
+    "UseVisualStyleBackColor": false
+   },
+   "children": []
+  },
+  "MasterPanelTitle": {
+   "name": "MasterPanelTitle",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 10.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 83,
+     "y": 6
+    },
+    "Size": {
+     "w": 126,
+     "h": 17
+    },
+    "TabIndex": 18,
+    "Text": "WurmShare - v-.-.-"
+   },
+   "children": []
+  },
+  "Button1": {
+   "name": "Button1",
+   "type": "Button",
+   "props": {
+    "BackColor": [
+     255,
+     255,
+     255,
+     0
+    ],
+    "BackgroundImage": "gear",
+    "BackgroundImageLayout": "Stretch",
+    "FlatStyle": "Popup",
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 5.0,
+     "bold": false
+    },
+    "ForeColor": [
+     255,
+     255,
+     0
+    ],
+    "Location": {
+     "x": 27,
+     "y": 2
+    },
+    "Margin": 2,
+    "Size": {
+     "w": 21,
+     "h": 22
+    },
+    "TabIndex": 13,
+    "TextAlign": "BottomLeft",
+    "UseVisualStyleBackColor": false
+   },
+   "children": []
+  },
+  "GroupBox5": {
+   "name": "GroupBox5",
+   "type": "GroupBox",
+   "props": {
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 24,
+     "y": 402
+    },
+    "Size": {
+     "w": 269,
+     "h": 104
+    },
+    "TabIndex": 18,
+    "TabStop": false,
+    "Text": "Capture Settings"
+   },
+   "children": [
+    "BaseFoodWaterHeightSelector",
+    "Label46",
+    "BaseFavorHeightSelector",
+    "Label45",
+    "BaseHealthStaminaHeightSelector",
+    "Label38"
+   ]
+  },
+  "BaseHealthStaminaHeightSelector": {
+   "name": "BaseHealthStaminaHeightSelector",
+   "type": "NumericUpDown",
+   "props": {
+    "BackColor": [
+     16,
+     32,
+     48
+    ],
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 178,
+     "y": 19
+    },
+    "Minimum": 1,
+    "Size": {
+     "w": 61,
+     "h": 20
+    },
+    "TabIndex": 5,
+    "Value": 13
+   },
+   "children": []
+  },
+  "Label38": {
+   "name": "Label38",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 9,
+     "y": 21
+    },
+    "Size": {
+     "w": 148,
+     "h": 13
+    },
+    "TabIndex": 4,
+    "Text": "Base Health / Stamina Height"
+   },
+   "children": []
+  },
+  "BaseFavorHeightSelector": {
+   "name": "BaseFavorHeightSelector",
+   "type": "NumericUpDown",
+   "props": {
+    "BackColor": [
+     16,
+     32,
+     48
+    ],
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 178,
+     "y": 45
+    },
+    "Minimum": 1,
+    "Size": {
+     "w": 61,
+     "h": 20
+    },
+    "TabIndex": 7,
+    "Value": 10
+   },
+   "children": []
+  },
+  "Label45": {
+   "name": "Label45",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 9,
+     "y": 47
+    },
+    "Size": {
+     "w": 95,
+     "h": 13
+    },
+    "TabIndex": 6,
+    "Text": "Base Favor Height"
+   },
+   "children": []
+  },
+  "BaseFoodWaterHeightSelector": {
+   "name": "BaseFoodWaterHeightSelector",
+   "type": "NumericUpDown",
+   "props": {
+    "BackColor": [
+     16,
+     32,
+     48
+    ],
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 178,
+     "y": 71
+    },
+    "Minimum": 1,
+    "Size": {
+     "w": 61,
+     "h": 20
+    },
+    "TabIndex": 9,
+    "Value": 8
+   },
+   "children": []
+  },
+  "Label46": {
+   "name": "Label46",
+   "type": "Label",
+   "props": {
+    "AutoSize": true,
+    "ForeColor": [
+     255,
+     218,
+     185
+    ],
+    "Location": {
+     "x": 9,
+     "y": 73
+    },
+    "Size": {
+     "w": 132,
+     "h": 13
+    },
+    "TabIndex": 8,
+    "Text": "Base Water / Food Height"
+   },
+   "children": []
+  },
+  "WurmShare_Overlay": {
+   "name": "WurmShare_Overlay",
+   "type": "Form",
+   "props": {
+    "AutoScaleDimensions": [
+     6.0,
+     13.0
+    ],
+    "AutoScaleMode": "Font",
+    "BackColor": [
+     64,
+     64,
+     64
+    ],
+    "ClientSize": {
+     "w": 2556,
+     "h": 1436
+    },
+    "ControlBox": false,
+    "Font": {
+     "family": "Microsoft Sans Serif",
+     "size": 8.0,
+     "bold": false
+    },
+    "FormBorderStyle": "None",
+    "Icon": "icon",
+    "MaximizeBox": false,
+    "MinimizeBox": false,
+    "Name": "\"WurmShare_Overlay\"",
+    "SizeGripStyle": "Hide",
+    "StartPosition": "Manual",
+    "TopMost": true,
+    "TransparencyKey": [
+     64,
+     64,
+     64
+    ]
+   },
+   "children": [
+    "UpdateNotifPanel",
+    "QuickStartGuidePanel",
+    "DebugPanel",
+    "SettingsPanel",
+    "MasterPanel"
+   ]
+  }
+ },
+ "creationOrder": [
+  "LogScanTick",
+  "MasterPanel",
+  "SettingsPanel",
+  "DebugPanel",
+  "NetworkTimer",
+  "QuickStartGuidePanel",
+  "UpdateNotifPanel",
+  "BorderPanel5",
+  "UpdateNotifDismissButton",
+  "Button8",
+  "UpdateNotifSubPanel",
+  "UpdateButton2",
+  "UpdateButton1",
+  "UpdateNotifText",
+  "BorderPanel4",
+  "Label44",
+  "Label43",
+  "Label42",
+  "Label41",
+  "Label40",
+  "Label39",
+  "Button5",
+  "Label37",
+  "Label36",
+  "Label35",
+  "Label34",
+  "Label32",
+  "GroupBox4",
+  "Label10",
+  "Label31",
+  "Label14",
+  "Label29",
+  "Label15",
+  "Label30",
+  "Label16",
+  "Label28",
+  "Label20",
+  "Label27",
+  "Label19",
+  "Label23",
+  "Label18",
+  "Label24",
+  "Label22",
+  "Label26",
+  "Label21",
+  "Label17",
+  "Label13",
+  "Label12",
+  "Label11",
+  "Label9",
+  "BorderPanel3",
+  "Button4",
+  "Label33",
+  "CombatTextBox",
+  "EventTextBox",
+  "NetCommsTextBox",
+  "Label6",
+  "BorderPanel2",
+  "Button3",
+  "GroupBox3",
+  "CheckBox2",
+  "NumericUpDown1",
+  "Label2",
+  "GroupBox1",
+  "RadioButton2",
+  "RadioButton1",
+  "Label25",
+  "Label8",
+  "GamePathTextBox",
+  "Label7",
+  "CharacterNameTextBox",
+  "CheckBox1",
+  "Button2",
+  "GroupBox2",
+  "Label5",
+  "Label4",
+  "ServerAddressBox",
+  "btnJoin",
+  "txtPassword",
+  "btnHost",
+  "btnLeave",
+  "Label3",
+  "Label1",
+  "BorderPanel1",
+  "pnlPartyHost",
+  "MasterPanelResizeGrabber",
+  "Panel2",
+  "Button7",
+  "Button6",
+  "MainButton",
+  "MasterPanelTitle",
+  "Button1",
+  "GroupBox5",
+  "BaseHealthStaminaHeightSelector",
+  "Label38",
+  "BaseFavorHeightSelector",
+  "Label45",
+  "BaseFoodWaterHeightSelector",
+  "Label46"
+ ],
+ "source": "Generated from Form1.Designer.vb by tools/parse_designer.py - do not edit by hand."
+}

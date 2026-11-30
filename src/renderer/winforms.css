@@ -1,0 +1,120 @@
+/*
+ * winforms.css - Windows 10 / visual-styles look of the WinForms controls
+ * used by WurmShare. Geometry (positions, sizes, colours, fonts) is applied
+ * inline from layout.json; this sheet supplies the common control chrome.
+ */
+@font-face { font-family: 'Selawik'; font-weight: 400; src: url('../../assets/fonts/selawk.woff2') format('woff2'); }
+@font-face { font-family: 'Selawik'; font-weight: 700; src: url('../../assets/fonts/selawkb.woff2') format('woff2'); }
+
+:root { --mss: "Microsoft Sans Serif", "MS Sans Serif", "Liberation Sans", Arimo, Arial, Helvetica, sans-serif; }
+
+html, body {
+    margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden;
+    -webkit-user-select: none; user-select: none; cursor: default;
+    font-family: var(--mss); font-size: 11px;           /* 8pt @ 96 DPI (GDI rounds -10.67 -> -11) */
+    -webkit-font-smoothing: subpixel-antialiased; text-rendering: optimizeLegibility;
+}
+* { box-sizing: border-box; }
+.wf { position: absolute; margin: 0; padding: 0; }
+.wf-panel, .wf-borderpanel, .wf-groupbox { overflow: hidden; }
+.wf-borderpanel > canvas.wf-paint { position: absolute; left: 0; top: 0; z-index: 0; pointer-events: none; }
+.wf-hidden { display: none !important; }
+
+/* Label (GDI TextRenderer, no padding) */
+.wf-label { white-space: pre; overflow: visible; }
+.wf-label.wrap { white-space: pre-wrap; overflow: hidden; display: flex; overflow-wrap: break-word; }
+
+/* GroupBox (themed): 1px #DCDCDC frame, caption 8px from the left */
+.wf-groupbox > .gb-frame { position: absolute; left: 0; right: 0; bottom: 0; border: 1px solid #dcdcdc; pointer-events: none; }
+.wf-groupbox > .gb-caption { position: absolute; left: 6px; top: 0; padding: 0 2px; white-space: pre; z-index: 1; }
+
+/* Buttons */
+.wf-button {
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    background-repeat: no-repeat; border-style: solid; border-width: 1px; outline: none;
+    font: inherit; padding: 0; white-space: pre; overflow: hidden;
+}
+.wf-button.flat { border-color: var(--frame); background-color: var(--face); }
+.wf-button.flat:hover { background-color: var(--over); }
+.wf-button.flat:active { background-color: var(--down); }
+.wf-button.popup { border-color: var(--shadow); background-color: var(--face); }
+.wf-button.popup:hover { border-color: var(--hl) var(--shadow) var(--shadow) var(--hl); }
+.wf-button.popup:active { border-color: var(--shadow) var(--hl) var(--hl) var(--shadow); background-position: var(--downpos); }
+.wf-button.std { border-color: #adadad; background-color: #e1e1e1; color: #000; }
+.wf-button.std:hover { border-color: #0078d7; background-color: #e5f1fb; }
+.wf-button.std:active { border-color: #005499; background-color: #cce4f7; }
+.wf-button > span { pointer-events: none; }
+
+/* TextBox, BorderStyle.FixedSingle -> WS_BORDER in COLOR_WINDOWFRAME */
+.wf-textbox {
+    border: 1px solid rgb(100, 100, 100); font: inherit; padding: 0 1px; outline: none;
+    caret-color: rgb(239, 223, 207); -webkit-user-select: text; user-select: text; cursor: text;
+}
+.wf-textbox::selection, .wf-rtb ::selection, .wf-nud input::selection { background: rgb(0, 120, 215); color: #fff; }
+
+/* NumericUpDown (Fixed3D, themed) */
+.wf-nud { border: 1px solid rgb(122, 122, 122); display: flex; }
+.wf-nud:hover { border-color: rgb(23, 23, 23); }
+.wf-nud:focus-within { border-color: rgb(0, 120, 215); }
+.wf-nud input {
+    flex: 1 1 auto; min-width: 0; border: 0; outline: none; font: inherit; padding: 0 0 0 2px;
+    background: transparent; color: inherit; caret-color: rgb(239, 223, 207);
+    -webkit-user-select: text; user-select: text; cursor: text;
+}
+.wf-nud .spin { flex: 0 0 15px; display: flex; flex-direction: column; }
+.wf-nud .spin > div {
+    flex: 1 1 50%; background: #f0f0f0; display: flex; align-items: center; justify-content: center;
+    border-left: 1px solid #f0f0f0;
+}
+.wf-nud .spin > div:hover { background: #e5f1fb; border-left-color: #e5f1fb; }
+.wf-nud .spin > div:active { background: #cce4f7; }
+.wf-nud .spin svg { width: 7px; height: 4px; fill: #606060; pointer-events: none; }
+
+/* CheckBox / RadioButton (Windows 10 theme) */
+.wf-check, .wf-radio { white-space: pre; display: flex; align-items: center; }
+.wf-check .glyph, .wf-radio .glyph {
+    position: absolute; left: 0; width: 13px; height: 13px; background: #fff;
+    border: 1px solid #333; display: flex; align-items: center; justify-content: center;
+}
+.wf-radio .glyph { border-radius: 50%; }
+.wf-check:hover .glyph, .wf-radio:hover .glyph { border-color: #0078d7; }
+.wf-check:active .glyph, .wf-radio:active .glyph { border-color: #005499; background: #cce4f7; }
+.wf-check .glyph svg { width: 9px; height: 9px; display: none; }
+.wf-check.checked .glyph svg { display: block; }
+.wf-check:hover .glyph svg path { stroke: #0078d7; }
+.wf-radio .glyph .dot { width: 5px; height: 5px; border-radius: 50%; background: #333; display: none; }
+.wf-radio.checked .glyph .dot { display: block; }
+.wf-radio:hover .glyph .dot { background: #0078d7; }
+.wf-check .txt, .wf-radio .txt { position: absolute; left: 17px; }
+
+/* RichTextBox (BorderStyle.None) */
+.wf-rtb {
+    overflow-x: hidden; overflow-y: auto; white-space: pre-wrap; overflow-wrap: break-word;
+    padding: 0 0 0 1px; outline: none; font: inherit; line-height: 13px;
+    -webkit-user-select: text; user-select: text; cursor: text;
+}
+
+/* Party grid (AutoScroll panel) + sub-panels */
+.party-grid { position: absolute; left: 0; top: 0; right: 0; bottom: 0; overflow: auto; }
+.party-grid > canvas { position: absolute; }
+.party-grid > .scroll-extent { position: absolute; width: 1px; height: 1px; visibility: hidden; }
+
+/* Classic Windows 10 scrollbars (17px) */
+::-webkit-scrollbar { width: 17px; height: 17px; background: #f0f0f0; }
+::-webkit-scrollbar-thumb { background: #cdcdcd; border: 2px solid #f0f0f0; border-width: 0 2px; }
+::-webkit-scrollbar-thumb:horizontal { border-width: 2px 0; }
+::-webkit-scrollbar-thumb:hover { background: #a6a6a6; }
+::-webkit-scrollbar-thumb:active { background: #606060; }
+::-webkit-scrollbar-corner { background: #f0f0f0; }
+::-webkit-scrollbar-button:single-button { display: block; width: 17px; height: 17px; background-color: #f0f0f0; background-repeat: no-repeat; background-position: center; }
+::-webkit-scrollbar-button:single-button:hover { background-color: #dadada; }
+::-webkit-scrollbar-button:single-button:active { background-color: #606060; }
+::-webkit-scrollbar-button:single-button:vertical:decrement { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='4'%3E%3Cpath d='M0 4L3.5 0L7 4z' fill='%23606060'/%3E%3C/svg%3E"); }
+::-webkit-scrollbar-button:single-button:vertical:increment { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='7' height='4'%3E%3Cpath d='M0 0L3.5 4L7 0z' fill='%23606060'/%3E%3C/svg%3E"); }
+::-webkit-scrollbar-button:single-button:horizontal:decrement { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='7'%3E%3Cpath d='M4 0L0 3.5L4 7z' fill='%23606060'/%3E%3C/svg%3E"); }
+::-webkit-scrollbar-button:single-button:horizontal:increment { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='4' height='7'%3E%3Cpath d='M0 0L4 3.5L0 7z' fill='%23606060'/%3E%3C/svg%3E"); }
+
+/* Capture surface */
+.cs-box { position: absolute; }
+.cs-nub { position: absolute; background: rgb(160, 160, 160); border: 1px solid rgb(105, 105, 105); cursor: nwse-resize; }
+.cs-nub:hover { background: rgb(144, 144, 144); }   /* Flat hover: lowButtonFace = 0.9 x ControlDark */

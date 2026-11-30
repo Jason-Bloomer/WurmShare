@@ -1,0 +1,101 @@
+{
+  "name": "wurmshare",
+  "productName": "WurmShare",
+  "version": "1.1.0",
+  "description": "WurmShare - A Party Interface for Wurm Online (Electron port)",
+  "author": "Jason Bloomer <bloomer.jason.a@gmail.com>",
+  "homepage": "https://github.com/Jason-Bloomer/WurmShare",
+  "license": "SEE LICENSE IN LICENSE",
+  "main": "src/main/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/unit.test.js",
+    "test:interop": "node test/interop-dotnet.js tools/interop/bin/vbharness.dll",
+    "layout": "python3 -I tools/parse_designer.py ../WurmShare/WurmShare/Form1.Designer.vb ../WurmShare/WurmShare/Form1.resx src/renderer/layout.json",
+    "dist:win": "electron-builder --win --publish never",
+    "dist:mac": "electron-builder --mac --publish never",
+    "dist:linux": "electron-builder --linux --publish never",
+    "build:harness": "dotnet build tools/interop/vbharness.vbproj -c Release -o tools/interop/bin -p:OriginalSource=../../../WurmShare/WurmShare"
+  },
+  "dependencies": {
+    "node-screenshots": "0.2.8"
+  },
+  "devDependencies": {
+    "electron": "45.2.3",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "xyz.wurmmaps.wurmshare",
+    "productName": "WurmShare",
+    "copyright": "WurmMaps.XYZ",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "src/**/*",
+      "assets/**/*",
+      "build/icon.png",
+      "package.json"
+    ],
+    "asarUnpack": [
+      "**/node_modules/node-screenshots*/**"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico"
+    },
+    "portable": {
+      "artifactName": "WurmShare.exe"
+    },
+    "mac": {
+      "target": [
+        {
+          "target": "zip"
+        },
+        {
+          "target": "dmg"
+        }
+      ],
+      "icon": "build/icon-512.png",
+      "category": "public.app-category.games",
+      "artifactName": "WurmShare-mac-${arch}.${ext}",
+      "extendInfo": {
+        "NSScreenCaptureUsageDescription": "WurmShare reads the Health, Stamina, Food, Water and Favor bars from the region you place the capture box over."
+      }
+    },
+    "linux": {
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon-512.png",
+      "category": "Game",
+      "artifactName": "WurmShare-x86_64.AppImage",
+      "syncDesktopName": true
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "Jason-Bloomer",
+        "repo": "WurmShare"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Jason-Bloomer/WurmShare.git"
+  },
+  "desktopName": "wurmshare.desktop"
+}
